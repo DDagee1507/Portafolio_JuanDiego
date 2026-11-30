@@ -26,3 +26,13 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 document.querySelectorAll(".blog-card,.education-item,.education-intro,.about-content,.about-image,.stat-card,.skill").forEach(el=>{
     el.style.opacity="0";el.style.transform="translateY(25px)";el.style.transition="opacity .7s ease,transform .7s ease";observer.observe(el);
 });
+/* ===== MIS TRABAJOS ===== */
+const imgModal=document.getElementById("imgModal"),imgFull=document.getElementById("imgFull");
+document.querySelectorAll(".work-fig").forEach(f=>f.addEventListener("click",()=>{const i=f.querySelector("img");imgFull.src=i.src;imgFull.alt=i.alt;imgModal.classList.add("show")}));
+const closeImg=()=>imgModal.classList.remove("show");
+document.getElementById("imgClose").addEventListener("click",closeImg);
+imgModal.addEventListener("click",e=>{if(e.target===imgModal)closeImg()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeImg()});
+const normBtns=document.querySelectorAll(".norm-tabs button"),normPanels=document.querySelectorAll(".norm-panel");
+normBtns.forEach(b=>b.addEventListener("click",()=>{normBtns.forEach(x=>x.classList.remove("active"));normPanels.forEach(p=>p.classList.remove("active"));b.classList.add("active");normPanels[b.dataset.tab].classList.add("active")}));
+document.querySelectorAll(".work-card,.norm").forEach(el=>{el.style.opacity="0";el.style.transform="translateY(25px)";el.style.transition="opacity .7s ease,transform .7s ease";observer.observe(el)});

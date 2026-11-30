@@ -17,6 +17,7 @@ INFORMACIÓN INCLUIDA:
 - Resolución de problemas 70%
 - Creatividad 60%
 - Adaptabilidad 75%
+- Sección "Mis trabajos": MER, MER detallado, MERE, reducción a tablas y normalización (1FN a BCFN) del proyecto ConduCar
 - Blog personalizado
 - Correo: jcontrerasdager@gmail.com
 - Instagram: @juan_diego07
@@ -28,4 +29,5 @@ INTERACCIONES:
 - Menú responsive para celular.
 - Animaciones al desplazarse.
 - Botón para volver arriba.
+- En "Mis trabajos": clic en cada diagrama para ampliarlo y pestañas para ver cada forma normal.
 - Correo, Instagram y teléfono son enlaces funcionales.
